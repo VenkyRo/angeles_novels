@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+Telugu:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "Noto Sans Telugu", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Georgia", "Noto Sans Telugu", serif;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #FDFCF7;
+  color: #1a1a1b;
+}
+
+.telugu-text {
+  font-family: var(--font-sans);
+}
+
+.glass-effect {
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.novel-card-hover {
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.novel-card-hover:hover {
+  transform: translateY(-4px);
+}
+
+/* Custom scrollbars for readable chapters */
+.reading-container::-webkit-scrollbar {
+  width: 8px;
+}
+.reading-container::-webkit-scrollbar-track {
+  background: transparent;
+}
+.reading-container::-webkit-scrollbar-thumb {
+  background: #e2e8f0;
+  border-radius: 4px;
+}
+.reading-container::-webkit-scrollbar-thumb:hover {
+  background: #cbd5e1;
+}
